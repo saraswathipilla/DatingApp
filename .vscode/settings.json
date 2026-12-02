@@ -1,0 +1,4 @@
+{
+    "dotnet.defaultSolution": "DatingApp.slnx",
+    "python-envs.defaultEnvManager": "ms-python.python:system"
+}
